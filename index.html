@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Siti Yulia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #080808;
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: rgba(255, 255, 255, 0.98) !important;
+            backdrop-filter: blur(10px);
+            padding: 15px 0;
+        }
+        .nav-link {
+            color: #080808 !important;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .main-content { padding-top: 60px; }
+
+        /* Hero Section */
+        .hero-bg {
+            background: radial-gradient(circle at top right, #333 0%, #ffffff 100%);
+            padding: 100px 0 80px 0;
+            color: #080808;
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 40px;
+            transform: rotate(-3deg);
+            border: 6px solid white;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Section Styling */
+        section { padding: 80px 0; }
+        .section-header { margin-bottom: 50px; }
+        .section-header h2 { font-weight: 800; letter-spacing: -1px; }
+
+        /* Card Styling */
+        .info-card {
+            background: #111;
+            border: 1px solid #222;
+            border-radius: 24px;
+            padding: 35px;
+            margin-bottom: 24px;
+            height: 100%;
+            transition: transform 0.3s ease;
+        }
+        .info-card:hover { transform: translateY(-5px); }
+
+        .card-title {
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #fff;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 1px solid #222;
+            padding-bottom: 15px;
+        }
+
+        /* Journey/Timeline */
+        .journey-item {
+            position: relative;
+            padding-left: 25px;
+            border-left: 1px solid #333;
+            padding-bottom: 20px;
+        }
+        .journey-item:last-child { border-left: transparent; padding-bottom: 0; }
+        .journey-item::before {
+            content: '';
+            position: absolute;
+            left: -5px;
+            top: 5px;
+            width: 9px;
+            height: 9px;
+            background: #fff;
+            border-radius: 50%;
+        }
+        .journey-date { font-size: 0.75rem; font-weight: 700; color: #666; }
+        .journey-title { font-weight: 700; font-size: 1rem; color: #fff; }
+        .journey-desc { font-size: 0.85rem; color: #888; margin-top: 4px; }
+
+        /* Skill Category */
+        .skill-group { margin-bottom: 20px; }
+        .skill-group-label { font-size: 0.7rem; color: #555; text-transform: uppercase; font-weight: 700; margin-bottom: 10px; }
+
+        .skill-pill {
+            background: #222;
+            color: #fff;
+            padding: 6px 14px;
+            border-radius: 100px;
+            display: inline-block;
+            margin: 0 5px 8px 0;
+            font-size: 0.75rem;
+            font-weight: 600;
+            border: 1px solid #333;
+            transition: 0.3s;
+        }
+        .skill-pill:hover { background: #fff; color: #000; }
+
+        /* Contact & Footer */
+        .contact-card { background: #fff; color: #000; border-radius: 30px; padding: 45px; }
+        .contact-link { text-decoration: none; color: #000; transition: 0.3s; font-weight: 600; }
+        .contact-link:hover { color: #555; }
+        
+        .map-frame { border-radius: 20px; overflow: hidden; height: 300px; border: 1px solid #eee; }
+
+        footer { border-top: 1px solid #1a1a1a; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-800 text-dark" href="#">PORTOFOLIO SITI YULIA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#profile">Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <section id="home" class="hero-bg text-center">
+            <div class="container">
+                <div class="mb-4">
+                    <img src="WhatsApp Image 2026-01-07 at 3.45.36 PM.jpeg" class="profile-img" alt="Siti Yulia">
+                </div>
+                <h1 class="fw-800 display-5 mb-3 text-dark">Siti Yulia</h1>
+                <p class="mx-auto text-dark fw-500 fs-5" style="max-width: 700px; line-height: 1.6;">
+                    Saya Mahasiswa aktif Sistem Informasi di Universitas Pamulang,Fokus pada saat ini saya sedang belajar dan mengembangkan karir serta tujuan untuk memperluas pengetahuan dalam dunia manajemen dan teknologi.
+                </p>
+            </div>
+        </section>
+
+        <section id="profile">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Profile</h2>
+                    <p class="text-secondary">Ringkasan kompetensi teknis dan perjalanan profesional saya.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="info-card">
+                            <div class="card-title"><i class="bi bi-cpu-fill"></i> Keahlian</div>
+                            <div class="skill-group">
+                                <div class="skill-group-label">Technical & Tools</div>
+                                <div class="skill-pill">Microsoft Office</div>
+                                <div class="skill-pill">SQL</div>
+                                <div class="skill-pill">HTML</div>
+                                <div class="skill-pill">CSS</div>
+                                <div class="skill-pill">C++</div>
+                            </div>
+                            <div class="skill-group">
+                                <div class="skill-group-label">Soft Skills</div>
+                                <div class="skill-pill">communication</div>
+                                <div class="skill-pill">team work</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="info-card">
+                            <div class="card-title"><i class="bi bi-briefcase-fill"></i> Pengalaman</div>
+                            <div class="journey-item">
+                                <div class="journey-date">2024 (PKL)</div>
+                                <div class="journey-title">Bank BJB Syariah</div>
+                                <div class="journey-desc">Mengelola administrasi berkas KPR dan bertanggung jawab atas penginputan database rekening koran nasabah secara akurat.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="info-card">
+                            <div class="card-title"><i class="bi bi-mortarboard-fill"></i> Pendidikan</div>
+                            <div class="journey-item">
+                                <div class="journey-date">2025 - Sekarang</div>
+                                <div class="journey-title">Universitas Pamulang</div>
+                                <div class="journey-desc">S1 Sistem Informasi - Mempelajari integrasi teknologi dalam manajemen bisnis.</div>
+                            </div>
+                            <div class="journey-item">
+                                <div class="journey-date">2022 - 2025</div>
+                                <div class="journey-title">SMK Yapia Parung</div>
+                                <div class="journey-desc">mempelajari dunia perbankan syariah</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak">
+            <div class="container">
+                <div class="contact-card shadow-lg">
+                    <div class="row g-5 align-items-center">
+                        <div class="col-md-5">
+                            <h2 class="fw-800 text-dark mb-4">Mari Terhubung</h2>
+                            <p class="text-muted mb-4">Jangan ragu untuk menghubungi saya melalui kontak di bawah ini.</p>
+                            
+                            <div class="mb-4 text-dark">
+                                <div class="mb-3 d-flex align-items-center gap-3">
+                                    <div class="bg-dark text-white rounded-circle p-2 d-flex"><i class="bi bi-envelope-at-fill"></i></div>
+                                    <a href="mailto:Sitiyulia1906@gmail.com" class="contact-link">Sitiyulia1906@gmail.com</a>
+                                </div>
+                                <div class="mb-3 d-flex align-items-center gap-3">
+                                    <div class="bg-dark text-white rounded-circle p-2 d-flex"><i class="bi bi-whatsapp"></i></div>
+                                    <a href="https://wa.me/6285782142535" class="contact-link">085782142535</a>
+                                </div>
+                                <div class="mb-3 d-flex align-items-center gap-3">
+                                    <div class="bg-dark text-white rounded-circle p-2 d-flex"><i class="bi bi-geo-alt-fill"></i></div>
+                                    <a href="https://share.google/b1z6i7H6FfsbcB2Qf" target="_blank" class="contact-link">Jl. Ps. Parung, Bogor</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-7">
+                            <div class="map-frame shadow-sm">
+                                <iframe 
+                                    width="100%" height="100%" frameborder="0" style="border:0"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15860.052674996452!2d106.7214631!3d-6.4259345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69e88d67280d9d%3A0x62660d26850742f5!2sPasar%20Parung!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center py-5">
+            <div class="d-flex justify-content-center gap-4 mb-3">
+                <a href="https://www.instagram.com/stiyliaaa" class="text-secondary fs-4"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/siti-y-41093a306" class="text-secondary fs-4"><i class="bi bi-linkedin"></i></a>
+            </div>
+            <p class="text-secondary small">© portofolio Siti Yulia.</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
